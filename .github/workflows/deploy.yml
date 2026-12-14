@@ -21,6 +21,7 @@ jobs:
 
       # Encrypted FTP (FTPS). lftp is used because the hosting requires TLS session
       # reuse on data connections, which other FTP clients do not support.
+      # assets/ goes first so new pages never point to a CSS/JS version that is not there yet.
       # Nothing is deleted on the server. Never uploaded: api/config.php, data/, uploads/
       # (server-only files with the admin data) and repository-only files.
       - name: Upload site over FTPS
@@ -35,6 +36,7 @@ jobs:
             set ftp:passive-mode true;
             set net:max-retries 3;
             set net:timeout 30;
+            mirror --reverse --verbose --parallel=4 assets assets;
             mirror --reverse --verbose --parallel=4 \
               --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .gitignore \
               --exclude-glob _src/ --exclude-glob README.md \

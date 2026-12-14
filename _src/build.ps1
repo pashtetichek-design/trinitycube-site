@@ -26,7 +26,7 @@ $preloader = @'
 </div>
 '@
 
-function Get-Ver([string]$f) { $h = (Get-FileHash -Algorithm SHA256 (Join-Path $OutDir $f)).Hash; return $h.Substring(0, 8).ToLower() }
+function Get-Ver([string]$f) { $h = (Get-FileHash -Algorithm SHA256 (Join-Path $OutDir $f)).Hash; return $h.Substring(0, 10).ToLower() }
 $cssVer = Get-Ver 'assets\css\style.css'
 $jsVer = Get-Ver 'assets\js\main.js'
 
