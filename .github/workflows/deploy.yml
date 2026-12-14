@@ -16,23 +16,29 @@ jobs:
       - name: Get the code
         uses: actions/checkout@v4
 
-      - name: Upload changed files over FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          server-dir: ./
-          # Files below are not uploaded and are never deleted on the server.
-          # api/config.php, data/content.json and uploads/ are not in Git at all.
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            _src/**
-            README.md
-            api/config.php
-            api/config.example.php
-            data/**
-            uploads/**
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      # Encrypted FTP (FTPS). lftp is used because the hosting requires TLS session
+      # reuse on data connections, which other FTP clients do not support.
+      # Nothing is deleted on the server. Never uploaded: api/config.php, data/, uploads/
+      # (server-only files with the admin data) and repository-only files.
+      - name: Upload site over FTPS
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          lftp -u "$FTP_USERNAME" --env-password "$FTP_SERVER" -e "
+            set ftp:ssl-force true;
+            set ftp:ssl-protect-data true;
+            set ftp:passive-mode true;
+            set net:max-retries 3;
+            set net:timeout 30;
+            mirror --reverse --verbose --parallel=4 \
+              --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .gitignore \
+              --exclude-glob _src/ --exclude-glob README.md \
+              --exclude-glob api/config.php --exclude-glob api/config.example.php \
+              --exclude-glob data/ --exclude-glob uploads/ \
+              ./ ./;
+            quit"
