@@ -1,0 +1,45 @@
+<main>
+<section class="page-hero">
+  <div class="page-hero__media" data-parallax><img src="{{R}}assets/img/{{IMAGE}}" alt=""></div>
+  <div class="wrap page-hero__content">
+    <div class="crumbs"><a href="{{L}}index.html">Home</a><span>/</span><a href="{{L}}services.html#programs">Programs</a><span>/</span>{{NAME}}</div>
+    <span class="eyebrow">program {{CAT}}</span>
+    <h1>{{NAME}}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap program">
+    <div data-reveal>
+      <div class="program__img"><img src="{{R}}assets/img/{{IMAGE}}" alt="{{NAME}}"></div>
+      <div class="program__text">
+        <span class="eyebrow">about the program</span>
+        <p>{{DESC}}</p>
+      </div>
+    </div>
+    <div class="program__side">
+      <div class="pcard" data-reveal>
+        <small>Price</small>
+        <div class="price">{{PRICE}}</div>
+        <button class="btn btn--block" data-book data-direction="{{DIRECTION}}" data-program="{{NAME}}" data-source="Program {{NAME}} (EN)">{{CTA}}</button>
+      </div>
+      <div class="pcard pcard--gift" data-reveal>
+        <small>Gift certificate</small>
+        <h3>{{NAME}} certificate</h3>
+        <p>{{GIFT}}</p>
+        <button class="btn btn--ghost" data-book data-direction="Подарунковий сертифікат" data-program="Сертифікат: {{NAME}}" data-source="Certificate {{NAME}} (EN)">Order a certificate</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">you may also like</span>
+      <h2 class="h2">Other programs</h2>
+    </div>
+    <div class="prog-grid">{{OTHER_CARDS}}</div>
+  </div>
+</section>
+</main>

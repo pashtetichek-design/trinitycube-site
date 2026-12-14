@@ -1,0 +1,45 @@
+<main>
+<section class="page-hero">
+  <div class="page-hero__media" data-parallax><img src="{{R}}assets/img/{{IMAGE}}" alt=""></div>
+  <div class="wrap page-hero__content">
+    <div class="crumbs"><a href="{{L}}index.html">Головна</a><span>/</span><a href="{{L}}services.html#programs">Програми</a><span>/</span>{{NAME}}</div>
+    <span class="eyebrow">програма {{CAT}}</span>
+    <h1>{{NAME}}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap program">
+    <div data-reveal>
+      <div class="program__img"><img src="{{R}}assets/img/{{IMAGE}}" alt="{{NAME}}"></div>
+      <div class="program__text">
+        <span class="eyebrow">опис послуги</span>
+        <p>{{DESC}}</p>
+      </div>
+    </div>
+    <div class="program__side">
+      <div class="pcard" data-reveal>
+        <small>Ціна послуги</small>
+        <div class="price">{{PRICE}}</div>
+        <button class="btn btn--block" data-book data-direction="{{DIRECTION}}" data-program="{{NAME}}" data-source="Програма {{NAME}}">{{CTA}}</button>
+      </div>
+      <div class="pcard pcard--gift" data-reveal>
+        <small>Подарунковий сертифікат</small>
+        <h3>Сертифікат {{NAME}}</h3>
+        <p>{{GIFT}}</p>
+        <button class="btn btn--ghost" data-book data-direction="Подарунковий сертифікат" data-program="Сертифікат: {{NAME}}" data-source="Сертифікат {{NAME}}">Замовити сертифікат</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">можливо, вам сподобається</span>
+      <h2 class="h2">Інші програми</h2>
+    </div>
+    <div class="prog-grid">{{OTHER_CARDS}}</div>
+  </div>
+</section>
+</main>

@@ -1,0 +1,12 @@
+# Server-only files: never commit, never overwritten by the deploy
+api/config.php
+data/*
+!data/.htaccess
+uploads/*
+!uploads/.htaccess
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp

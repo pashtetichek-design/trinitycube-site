@@ -1,0 +1,8 @@
+# Відкритий лише content.json (його читає головна сторінка)
+<FilesMatch ".*">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^content\.json$">
+  Require all granted
+</FilesMatch>
+Options -Indexes

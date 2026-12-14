@@ -1,0 +1,8 @@
+# Доступ ззовні лише до send.php
+<FilesMatch ".*">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^send\.php$">
+  Require all granted
+</FilesMatch>
+Options -Indexes

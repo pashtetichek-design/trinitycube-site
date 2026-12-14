@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "beauty", "name": "Beauty", "image": "prog-beauty.jpg", "direction": "Естетична косметологія",
+    "uk": { "cat": "для неї", "desc": "Відкрийте для себе нашу ексклюзивну програму краси, що включає комплексні послуги для догляду за шкірою обличчя та тіла. Інноваційні методи догляду, індивідуальні процедури, високоякісні продукти.", "price": "7500 грн", "gift": "Подаруйте турботу про себе.", "cta": "Записатися до косметолога" },
+    "en": { "cat": "for her", "desc": "Discover our exclusive beauty program with comprehensive face and body skin care. Innovative care methods, individual treatments and high-quality products.", "price": "7500 UAH", "gift": "Give the gift of self-care.", "cta": "Book a cosmetologist" }
+  },
+  {
+    "slug": "beautiful-mom", "name": "Beautiful mom", "image": "prog-beautiful-mom.jpg", "direction": "Естетика та відновлення тіла",
+    "uk": { "cat": "для неї", "desc": "Наша особлива програма призначена для мам і допоможе відновити гармонію та красу після народження дитини. Ми пропонуємо інтенсивні відновлюючі процедури з індивідуальним підходом, щоб кожна мама відчула себе особливою та доглянутою.", "price": "7500 грн", "gift": "Подаруйте турботу для мам.", "cta": "Записатися на програму" },
+    "en": { "cat": "for her", "desc": "A special program for mothers that helps restore harmony and beauty after the birth of a child. Intensive restorative treatments with an individual approach, so every mother feels special and cared for.", "price": "7500 UAH", "gift": "Give care to moms.", "cta": "Book the program" }
+  },
+  {
+    "slug": "beauty-for-men", "name": "Beauty for men", "image": "prog-beauty-for-men.jpg", "direction": "Естетична косметологія",
+    "uk": { "cat": "для нього", "desc": "Наші послуги з чоловічої косметології відповідають найвищим стандартам якості. Ми пропонуємо індивідуальний догляд за шкірою та спеціалізовані процедури, щоб кожен клієнт міг насолоджуватися бездоганним результатом і комфортом.", "price": "7500 грн", "gift": "Подаруйте турботу про близького.", "cta": "Записатися до косметолога" },
+    "en": { "cat": "for him", "desc": "Our men's cosmetology services meet the highest quality standards. Individual skin care and specialised treatments, so every client enjoys an impeccable result and comfort.", "price": "7500 UAH", "gift": "Give care to your loved one.", "cta": "Book a cosmetologist" }
+  },
+  {
+    "slug": "teenage-cosmetology", "name": "Teenage cosmetology", "image": "prog-teenage-cosmetology.jpg", "direction": "Естетична косметологія",
+    "uk": { "cat": "для підлітків", "desc": "Спеціальна програма для підлітків, яка допоможе впоратися з проблемами шкіри у підлітковому віці. Ми використовуємо спеціальні методики та безпечні продукти, щоб забезпечити ефективний догляд за шкірою і покращити її стан.", "price": "7500 грн", "gift": "Подаруйте турботу про шкіру підліткам.", "cta": "Записатися до косметолога" },
+    "en": { "cat": "for teens", "desc": "A special program that helps teenagers cope with skin problems during adolescence. We use special techniques and safe products to provide effective skin care and improve skin condition.", "price": "7500 UAH", "gift": "Give skin care to teenagers.", "cta": "Book a cosmetologist" }
+  },
+  {
+    "slug": "beauty-for-hands", "name": "Beauty for hands", "image": "prog-beauty-for-hands.jpg", "direction": "Естетична косметологія",
+    "uk": { "cat": "для всіх", "desc": "Ідеальні руки з нашою програмою догляду: манікюр, парафінотерапія, масаж.", "price": "7500 грн", "gift": "Подаруйте догляд за руками.", "cta": "Записатися на програму" },
+    "en": { "cat": "for everyone", "desc": "Perfect hands with our care program: manicure, paraffin therapy, massage.", "price": "7500 UAH", "gift": "Give the gift of hand care.", "cta": "Book the program" }
+  },
+  {
+    "slug": "healthy-back", "name": "Healthy back", "image": "prog-healthy-back.jpg", "direction": "Студія здорової спини та суглобів",
+    "uk": { "cat": "для всіх", "desc": "Програма для здоров'я спини, що включає лікувальні та профілактичні процедури: масаж і спеціальні вправи.", "price": "7500 грн", "gift": "Подаруйте здорову спину.", "cta": "Записатися на тренування" },
+    "en": { "cat": "for everyone", "desc": "A back health program with therapeutic and preventive treatments: massage and special exercises.", "price": "7500 UAH", "gift": "Give the gift of a healthy back.", "cta": "Book a session" }
+  },
+  {
+    "slug": "mental-health", "name": "Mental health", "image": "prog-mental-health.jpg", "direction": "Естетика та відновлення тіла",
+    "uk": { "cat": "для всіх", "desc": "Програма для підтримки психічного здоров'я: консультації з психологом і релаксаційні техніки.", "price": "7500 грн", "gift": "Подаруйте турботу про внутрішню рівновагу.", "cta": "Записатися на консультацію" },
+    "en": { "cat": "for everyone", "desc": "A program to support mental health: consultations with a psychologist and relaxation techniques.", "price": "7500 UAH", "gift": "Give care for inner balance.", "cta": "Book a consultation" }
+  },
+  {
+    "slug": "massage", "name": "Massage", "image": "prog-massage.jpg", "direction": "Естетика та відновлення тіла",
+    "uk": { "cat": "для всіх", "desc": "Різноманітні види масажу для повного розслаблення: класичний, тайський, спортивний.", "price": "7500 грн", "gift": "Подаруйте чуттєвий масаж.", "cta": "Записатися на масаж" },
+    "en": { "cat": "for everyone", "desc": "Various types of massage for complete relaxation: classic, Thai, sports massage.", "price": "7500 UAH", "gift": "Give the gift of massage.", "cta": "Book a massage" }
+  },
+  {
+    "slug": "dance-school", "name": "Dance school", "image": "prog-dance-school.jpg", "direction": "Студія руху та танцю",
+    "uk": { "cat": "для всіх", "desc": "Танцювальна школа для всіх вікових груп: різні стилі танцю та професійні інструктори.", "price": "7500 грн", "gift": "Подаруйте вміння танцювати.", "cta": "Записатися на тренування" },
+    "en": { "cat": "for everyone", "desc": "A dance school for all ages: different dance styles and professional instructors.", "price": "7500 UAH", "gift": "Give the gift of dance.", "cta": "Book a class" }
+  }
+]
