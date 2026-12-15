@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRINITY CLUB — клубні картки та привілеї</title>
+  <meta name="description" content="Клубна система TRINITY: клубні картки, пакети послуг і привілеї для постійних членів та їхніх родин.">
+  <meta property="og:title" content="TRINITY CLUB — клубні картки та привілеї">
+  <meta property="og:description" content="Клубна система TRINITY: клубні картки, пакети послуг і привілеї для постійних членів та їхніх родин.">
+  <meta property="og:image" content="assets/img/hero-poster.jpg">
+  <meta name="theme-color" content="#f3ebe4">
+  <link rel="alternate" hreflang="uk" href="club.html">
+  <link rel="alternate" hreflang="en" href="en/club.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=ea54a656d7">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-root="" data-lroot="" data-page="club">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="397 259 287 340">
+    <polygon fill="currentColor" points="397,341 540,259 684,341 684,378 540,460 540,424 654,358 609,333 495,399 495,433 465,416 465,381 578,316 540,294 427,358 427,394 397,378"/>
+    <polygon fill="currentColor" points="397,413 540,495 684,413 684,449 540,531 397,449"/>
+    <polygon fill="currentColor" points="397,481 540,563 684,481 684,517 540,599 397,517"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</svg>
+
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a href="index.html" class="logo" aria-label="TRINITY — на головну">
+      <svg class="logo__mark" aria-hidden="true"><use href="#mark"/></svg>
+      <img class="logo__word logo__word--light" src="assets/img/wordmark-light.png" alt="TRINITY Family Wellness Club" width="616" height="196">
+      <img class="logo__word logo__word--dark" src="assets/img/wordmark-dark.png" alt="" width="616" height="196">
+    </a>
+    <nav class="nav" aria-label="Головне меню">
+      <ul>
+        <li><a href="about.html">Про нас</a>
+          <ul class="sub">
+            <li><a href="about.html#approach">Наш підхід</a></li>
+            <li><a href="about.html#team">Команда</a></li>
+            <li><a href="about.html#partners">Партнери</a></li>
+            <li><a href="about.html#licenses">Ліцензії і сертифікати</a></li>
+          </ul>
+        </li>
+        <li><a href="services.html">Послуги</a>
+          <ul class="sub">
+            <li><a href="cosmetology.html">Естетична косметологія</a></li>
+            <li><a href="body.html">Естетика та відновлення тіла</a></li>
+            <li><a href="back.html">Студія здорової спини та суглобів</a></li>
+            <li><a href="services.html#movement">Студія руху та танцю</a></li>
+            <li><a href="services.html#kids">Дитячий клуб</a></li>
+            <li><a href="services.html#academy">Академія знань та культури</a></li>
+          </ul>
+        </li>
+        <li><a href="services.html#programs">Програми</a>
+          <ul class="sub">
+            <li><a href="programs/beauty.html">Beauty</a></li>
+            <li><a href="programs/beautiful-mom.html">Beautiful mom</a></li>
+            <li><a href="programs/beauty-for-men.html">Beauty for men</a></li>
+            <li><a href="programs/teenage-cosmetology.html">Teenage cosmetology</a></li>
+            <li><a href="programs/beauty-for-hands.html">Beauty for hands</a></li>
+            <li><a href="programs/healthy-back.html">Healthy back</a></li>
+            <li><a href="programs/mental-health.html">Mental health</a></li>
+            <li><a href="programs/massage.html">Massage</a></li>
+            <li><a href="programs/dance-school.html">Dance school</a></li>
+          </ul>
+        </li>
+        <li><a href="club.html">Клуб</a></li>
+        <li><a href="academy.html">Академія</a></li>
+        <li><a href="index.html#events">Афіша</a></li>
+        <li><a href="article.html">Статті</a></li>
+        <li><a href="prices.html">Ціни</a></li>
+      </ul>
+    </nav>
+    <div class="header__tools">
+      <a class="header__phone" href="tel:+380932635329">+38 (093) 263-53-29</a>
+      <span class="lang">UA · <a href="en/club.html" hreflang="en">EN</a></span>
+      <button class="btn" data-book data-source="Шапка сайту">Записатися на візит</button>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <button class="mnav__close" id="mnavClose" aria-label="Закрити меню">&times;</button>
+  <ul>
+    <li><a href="index.html">Головна</a></li>
+    <li><a href="about.html">Про нас</a></li>
+    <li><a href="services.html">Послуги</a></li>
+    <li><a href="services.html#programs">Програми</a></li>
+    <li><a href="club.html">Клуб</a></li>
+    <li><a href="academy.html">Академія</a></li>
+    <li><a href="index.html#events">Афіша заходів</a></li>
+    <li><a href="article.html">Корисні статті</a></li>
+    <li><a href="prices.html">Ціни</a></li>
+    <li><a href="index.html#contacts">Контакти</a></li>
+  </ul>
+  <div class="mnav__foot">
+    <a href="tel:+380932635329">+38 (093) 263-53-29</a>
+    <a href="en/club.html" hreflang="en">English version</a>
+  </div>
+</div>
+
+<main>
+<section class="page-hero">
+  <div class="page-hero__media" data-parallax><img src="assets/img/interior-2.jpg" alt=""></div>
+  <div class="wrap page-hero__content">
+    <div class="crumbs"><a href="index.html">Головна</a><span>/</span>Клуб</div>
+    <h1>TRINITY CLUB</h1>
+    <p>Спільнота людей, які цінують здоров'я, якісний відпочинок і час з родиною.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="club__panel" data-reveal>
+      <div class="club__visual" id="clubVisual">
+        <div class="club-card" id="clubCard">
+          <div class="club-card__top">
+            <svg aria-hidden="true"><use href="#mark"/></svg>
+            <span class="club-card__tier">Member</span>
+          </div>
+          <div>
+            <div class="club-card__word"><img src="assets/img/wordmark-light.png" alt=""></div>
+            <div class="club-card__sub">Club card</div>
+          </div>
+        </div>
+      </div>
+      <div class="club__body">
+        <span class="eyebrow">ласкаво просимо</span>
+        <h2 class="h2">Клуб, де турбота <em>починається з родини</em></h2>
+        <p>Наша клубна система пропонує унікальні привілеї для постійних членів. Ми віримо, що справжнє благополуччя починається з родини, тому пропонуємо комплексний підхід до оздоровлення, краси та розвитку, який допомагає кожному члену вашої родини досягти балансу та внутрішньої гармонії.</p>
+        <ul class="perks">
+          <li><span><b>Клубні картки</b> — персональні та сімейні, на різний термін</span></li>
+          <li><span><b>Пакети послуг</b> — косметологія, тіло, рух і заняття для дітей у вигідних комплектах</span></li>
+          <li><span><b>Привілеї</b> — пріоритетний запис, закриті події клубу та подарунки для членів</span></li>
+        </ul>
+        <div class="btn-row">
+          <button class="btn" data-book data-direction="TRINITY CLUB (клубна картка)" data-source="Сторінка «Клуб»">Стати членом клубу</button>
+          <a class="btn btn--ghost" href="prices.html">Ціни</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">простір клубу</span>
+      <h2 class="h2">Атмосфера TRINITY</h2>
+      <p class="lead">Світлі зали, тепле дерево і м'яке світло: тут хочеться сповільнитися.</p>
+    </div>
+    <div class="gallery">
+      <figure data-reveal><img src="assets/img/interior-1.jpg" alt="Зала для практик" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/img/interior-8.jpg" alt="Рецепція клубу" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/img/interior-3.jpg" alt="Кабінет процедур" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/img/interior-4.jpg" alt="Кабінет догляду" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/img/interior-5.jpg" alt="Косметологічний кабінет" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/img/interior-7.jpg" alt="Кабінети клубу" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band" data-reveal>
+      <div>
+        <h2 class="h2">Долучитися до клубу</h2>
+        <p>Залиште заявку, і адміністратор підбере картку або пакет саме для вашої родини.</p>
+      </div>
+      <button class="btn" data-book data-direction="TRINITY CLUB (клубна картка)" data-source="Сторінка «Клуб», низ">Стати членом клубу</button>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">
+          <svg aria-hidden="true"><use href="#mark"/></svg>
+          <img src="assets/img/wordmark-light.png" alt="TRINITY Family Wellness Club">
+        </div>
+        <p>Простір здоров'я, гармонії та розвитку для всієї родини в серці Печерська.</p>
+      </div>
+      <div>
+        <h4>Клуб</h4>
+        <ul>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="about.html#team">Команда</a></li>
+          <li><a href="club.html">TRINITY CLUB</a></li>
+          <li><a href="prices.html">Ціни</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Напрями</h4>
+        <ul>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="services.html#programs">Програми</a></li>
+          <li><a href="academy.html">Академія</a></li>
+          <li><a href="article.html">Корисні статті</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <ul>
+          <li>Київ, вул. Звіринецька, 61А</li>
+          <li><a href="tel:+380932635329">+38 (093) 263-53-29</a></li>
+          <li><a href="mailto:info@trinitycube.com.ua">info@trinitycube.com.ua</a></li>
+          <li>Пн – Пт 10:00 – 20:00<br>Сб – Нд 11:00 – 22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> TRINITY Family Wellness Club</span>
+      <span>Здоров'я · Гармонія · Розвиток</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <button class="btn" data-book data-source="Мобільна кнопка внизу екрана">Записатися на візит</button>
+</div>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookTitle" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box">
+    <button class="modal__close" data-close aria-label="Закрити">&times;</button>
+    <svg class="modal__mark" aria-hidden="true"><use href="#mark"/></svg>
+    <form id="bookForm" novalidate>
+      <h2 class="modal__title" id="bookTitle">Ваш перший візит до TRINITY</h2>
+      <p class="modal__sub">Залиште контакти, і ми підберемо зручний час.</p>
+      <div class="field">
+        <label for="fName">Ваше ім'я</label>
+        <input id="fName" name="name" type="text" placeholder="Ім'я" autocomplete="name" required maxlength="80">
+      </div>
+      <div class="field">
+        <label for="fPhone">Номер телефону</label>
+        <input id="fPhone" name="phone" type="tel" placeholder="+380" value="+380" autocomplete="tel" inputmode="tel" required maxlength="20">
+      </div>
+      <div class="field">
+        <label for="fDir">Оберіть напрям</label>
+        <select id="fDir" name="direction">
+          <option value="">Оберіть послугу</option>
+          <option>Естетична косметологія</option>
+          <option>Естетика та відновлення тіла</option>
+          <option>Студія здорової спини та суглобів</option>
+          <option>Студія руху та танцю</option>
+          <option>Дитячий клуб</option>
+          <option>Академія знань та культури</option>
+          <option>TRINITY CLUB (клубна картка)</option>
+          <option>Подія з афіші</option>
+          <option>Подарунковий сертифікат</option>
+        </select>
+      </div>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="source" id="fSource">
+      <button class="btn btn--block" type="submit" id="bookSubmit">Записатися</button>
+      <p class="form-error" id="bookError"></p>
+      <p class="form-note">Наш адміністратор зв'яжеться з вами для узгодження зручного часу.</p>
+    </form>
+    <div class="form-msg" id="bookDone">
+      <h3>Дякуємо!</h3>
+      <p class="lead">Заявку отримано. Адміністратор TRINITY зателефонує вам найближчим часом.</p>
+      <button class="btn btn--ghost" data-close>Закрити</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="assets/js/main.js?v=f8fa2e1af7"></script>
+</body>
+</html>
