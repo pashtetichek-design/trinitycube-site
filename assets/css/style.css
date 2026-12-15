@@ -615,3 +615,15 @@ p { margin: 0 0 1em; }
 /* стаття */
 .article__body h3 { font-size: 22px; font-weight: 500; margin: 1.6em 0 .6em; color: var(--ink, #2b2522); }
 .article .btn-row { margin-top: 40px; }
+
+/* ---------- сторінки напрямів (cosmetology / body / back) ---------- */
+.split--top { align-items: start; }
+.dir-text .h2 { margin-bottom: 16px; }
+.dir-text p { margin-bottom: 1em; color: #3f3833; }
+.prose.dir-text { max-width: 820px; }
+.dir-list--plain { margin: 6px 0 22px; }
+.dir-list--plain li { padding: 11px 0; }
+.center-chips { justify-content: center; margin: 0 0 40px; }
+.cta-band .h2 + p { margin-top: 10px; }
+.cta-band p + p { margin-top: .7em; }
+.cta-band .motto { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--brand-dark); margin-top: 1em; }
