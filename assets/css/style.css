@@ -187,6 +187,10 @@ p { margin: 0 0 1em; }
 .hero__content { position: relative; z-index: 2; padding: 120px 24px 90px; }
 .hero { align-items: end; }
 .hero__content { padding-bottom: clamp(90px, 15vh, 150px) !important; }
+/* мобільні / вертикальні екрани: обрізаємо темну стелю фото, щоб під шапкою не було порожнього відступу */
+@media (orientation: portrait) and (max-width: 960px) {
+  .hero__media { top: -28%; }
+}
 
 /* заставка */
 .preloader {
