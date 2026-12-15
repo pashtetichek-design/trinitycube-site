@@ -631,3 +631,135 @@ p { margin: 0 0 1em; }
 .cta-band .h2 + p { margin-top: 10px; }
 .cta-band p + p { margin-top: .7em; }
 .cta-band .motto { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--brand-dark); margin-top: 1em; }
+
+/* ---------- сторінки за PDF-макетами: Клуб (club) і Школа здорової постави (back) ---------- */
+.lp { --lp-serif: "Tinos", "Times New Roman", Georgia, serif; --lp-brown: #684732; --lp-accent: #6f4a35; --lp-card: #faf5f1; --lp-peach: #f6ece4; --lp-deposit: #ebd6c5; --lp-r: 18px; background: #fff; }
+.lp--back { --lp-serif: "Noto Serif", Georgia, serif; --lp-card: #f3e5d8; --lp-peach: #faf7f2; background: #fffcf9; }
+.lp h1, .lp h2, .lp h3 { font-family: var(--lp-serif); font-weight: 400; color: #2b2320; }
+.lp p { color: #3f3530; }
+.lp-sec { padding: clamp(40px, 5vw, 64px) 0; }
+.lp-sec--peach { background: var(--lp-peach); }
+.lp-sec--tight { padding-top: 0; }
+.lp-kicker { display: block; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--lp-accent); margin-bottom: 14px; }
+.lp--back .lp-kicker { letter-spacing: .02em; font-size: 14px; }
+.lp-kicker b { font-weight: 600; margin-right: .5em; }
+.lp-h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.15; margin-bottom: 18px; }
+.lp-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 12px 34px; border-radius: 999px; border: 1px solid var(--lp-brown); background: var(--lp-brown); color: #fff; font-size: 14px; font-weight: 600; letter-spacing: .01em; transition: background .3s var(--ease), color .3s var(--ease); cursor: pointer; }
+.lp-btn:hover { background: #4f3424; }
+.lp-btn--ghost { background: transparent; color: #3b2a20; }
+.lp-btn--ghost:hover { background: var(--lp-brown); color: #fff; }
+.lp-btns { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* hero */
+.lp-hero { background: var(--lp-peach); padding: calc(var(--header-h) + 30px) 0 clamp(36px, 4vw, 52px); }
+.lp-hero__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 80px); align-items: center; }
+.lp-hero h1 { font-size: clamp(42px, 5.2vw, 64px); line-height: 1.05; margin-bottom: 10px; }
+.lp-hero__sub { font-family: var(--lp-serif); font-size: clamp(26px, 3vw, 38px); line-height: 1.2; color: #2b2320; margin: 0 0 24px; }
+.lp-hero__text { font-size: 18px; line-height: 1.6; max-width: 470px; margin-bottom: 30px; }
+.lp-hero__img img { width: 100%; height: auto; }
+.lp-hero__img--arch img { border-radius: 40% 40% 22px 22px / 50% 50% 22px 22px; aspect-ratio: 860 / 680; object-fit: cover; }
+.lp-hero__img--round img { border-radius: 26px; aspect-ratio: 4 / 2.65; object-fit: cover; }
+.lp--back .lp-hero h1 { font-size: clamp(40px, 4.8vw, 58px); line-height: 1.2; margin-bottom: 22px; }
+.lp--back .lp-hero__sub { font-family: var(--sans); font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; margin-bottom: 14px; }
+.lp--back .lp-hero__text { font-size: 16px; color: #6a5d55; margin-bottom: 22px; }
+.lp--back .lp-hero .lp-kicker { letter-spacing: .02em; font-size: 13px; }
+
+/* шапка розділу з текстом праворуч */
+.lp-head { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 60px; align-items: end; margin-bottom: 34px; }
+.lp-head .lp-h2 { margin: 0; }
+.lp-head p { margin: 0; color: #6a5d55; font-size: 15px; max-width: 360px; justify-self: end; }
+
+/* картки 01-03 / 01-06 */
+.lp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.lp-card { background: var(--lp-card); border-radius: var(--lp-r); padding: 26px 22px 30px; }
+.lp-card__n { display: block; font-family: var(--lp-serif); font-size: 30px; line-height: 1; color: var(--lp-accent); margin-bottom: 22px; }
+.lp--back .lp-card__n { font-family: var(--sans); font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+.lp-card h3 { font-size: 23px; line-height: 1.25; margin-bottom: 14px; }
+.lp-card p { margin: 0; font-size: 15px; line-height: 1.55; color: #5d514a; }
+.lp--back .lp-card { padding: 22px 20px 26px; }
+.lp--back .lp-card h3 { font-size: 21px; margin-bottom: 10px; }
+
+/* депозит */
+.lp-deposit { display: grid; grid-template-columns: 1fr 1.2fr; gap: 30px; align-items: center; background: var(--lp-deposit); border-radius: var(--lp-r); padding: clamp(26px, 3vw, 40px) clamp(22px, 2.6vw, 30px); }
+.lp-deposit__sum { font-family: var(--lp-serif); font-size: clamp(46px, 5.4vw, 60px); line-height: 1.05; color: #6a4532; }
+.lp-deposit__cap { display: block; margin-top: 10px; font-weight: 600; color: #6a4532; }
+.lp-deposit__lead { font-size: 18px; line-height: 1.5; margin: 0 0 4px; color: #2b2320 !important; }
+.lp-deposit__note { font-size: 13px; color: #6a5d55 !important; margin: 0; }
+
+/* клубні карти */
+.lp-sub { color: #6a5d55 !important; font-size: 16px; margin: -4px 0 32px; }
+.lp-tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.lp-tier { background: var(--lp-card); border-radius: var(--lp-r); padding: 20px 20px 28px; }
+.lp-tier__top { display: grid; grid-template-columns: 184px 1fr; gap: 20px; align-items: start; padding-bottom: 16px; border-bottom: 1px solid #e6dad1; margin-bottom: 16px; }
+.lp-ccard { border-radius: 10px; padding: 14px 16px 14px; aspect-ratio: 184 / 111; display: flex; flex-direction: column; background: #e8d5c6; color: #3b2a20; }
+.lp-ccard__brand { font-family: var(--lp-serif); font-size: 16px; letter-spacing: .28em; }
+.lp-ccard__name { font-weight: 600; font-size: 17px; letter-spacing: .02em; padding: 2px 0 8px; border-bottom: 1px solid currentColor; }
+.lp-ccard__meta { margin-top: auto; font-size: 8px; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.lp-ccard--premium { background: #c4a07c; }
+.lp-ccard--family { background: #dfc0a8; }
+.lp-ccard--honor { background: #4a3529; color: #f3e5d8; }
+.lp-tier__label { font-size: 14px; font-weight: 600; color: var(--lp-accent); margin-bottom: 10px; }
+.lp-tier h3 { font-size: 23px; line-height: 1.05; margin-bottom: 8px; }
+.lp-tier__perk { font-size: 14px; font-weight: 600; color: #7a5a44; }
+.lp-list { list-style: none; margin: 0; padding: 0; }
+.lp-list li { position: relative; padding: 0 0 0 20px; margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: #2f2622; }
+.lp-list li::before { content: ""; position: absolute; left: 4px; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: #8a6a55; }
+
+/* статус */
+.lp-status { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 60px; align-items: center; }
+.lp-status .lp-h2 { margin: 0; font-size: clamp(28px, 3vw, 34px); }
+.lp-status p { margin: 0; color: #6a5d55 !important; font-size: 15px; line-height: 1.65; }
+
+/* нижній CTA клубу */
+.lp-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--lp-deposit); border-radius: var(--lp-r); padding: 26px 24px; }
+.lp-cta h2 { font-size: clamp(28px, 3vw, 34px); margin-bottom: 10px; }
+.lp-cta p { margin: 0; font-size: 15px; }
+.lp-cta a { color: inherit; }
+
+/* Школа постави */
+.lp-why { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 60px; align-items: start; }
+.lp-why p { font-size: 17px; line-height: 1.6; }
+.lp-box { background: var(--lp-card); border-radius: 22px; padding: 22px 26px; }
+.lp-box .lp-list li, .lp-res .lp-list li { font-size: 17px; margin-bottom: 14px; }
+.lp-box .lp-list li:last-child { margin-bottom: 0; }
+.lp-rule { border: 0; border-top: 1px solid #ddd2c2; margin: 34px 0 0; }
+.lp-intro { font-size: 18px; line-height: 1.6; margin: -4px 0 26px; max-width: 980px; }
+.lp-how { background: #f9f6f1; border-radius: 22px; padding: 22px 22px 26px; margin-top: 26px; }
+.lp-how .lp-kicker { margin-bottom: 10px; }
+.lp-how p { font-size: 17px; margin: 0 0 22px; }
+.lp-how__tags { font-weight: 600; color: #6a4532 !important; margin: 0 !important; font-size: 15px !important; }
+.lp-res { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 60px; align-items: start; }
+.lp-res__goal { font-size: 19px !important; line-height: 1.55; color: #2b2320 !important; margin-bottom: 40px; }
+.lp-res__note { font-size: 14px; color: #776a61 !important; margin: 0; }
+.lp-res .lp-list { padding-top: 6px; }
+.lp-join { display: grid; grid-template-columns: 1fr 340px; gap: 30px; align-items: center; background: linear-gradient(90deg, #f3e3d2, #f8efe6); border-radius: 22px; padding: 18px 16px 18px 24px; }
+.lp-join h2 { font-size: clamp(28px, 3vw, 36px); margin-bottom: 14px; }
+.lp-join p { font-size: 17px; line-height: 1.55; margin-bottom: 10px; }
+.lp-join__fine { font-style: italic; color: #6a5d55 !important; font-size: 14px !important; margin-bottom: 20px !important; }
+.lp-join__img img { width: 100%; height: auto; aspect-ratio: 300 / 222; object-fit: cover; border-radius: 22px; }
+.lp-disclaimer { font-size: 13px; color: #776a61 !important; margin: 16px 0 0; }
+
+@media (max-width: 960px) {
+  .lp-hero__grid, .lp-head, .lp-deposit, .lp-tiers, .lp-status, .lp-why, .lp-res, .lp-join { grid-template-columns: 1fr; }
+  .lp-head p { justify-self: start; }
+  .lp-cards { grid-template-columns: 1fr 1fr; }
+  .lp-hero__img { order: -1; }
+  .lp-hero { padding-top: calc(var(--header-h) + 18px); }
+  .lp-hero__img--arch { max-width: 520px; }
+  .lp-cta { flex-direction: column; align-items: flex-start; }
+  .lp-join { padding: 22px 18px; }
+  .lp-join__img { order: -1; }
+  .lp-res__goal { margin-bottom: 16px; }
+}
+@media (max-width: 600px) {
+  .lp-cards { grid-template-columns: 1fr; }
+  .lp-hero h1 { font-size: 40px; }
+  .lp--back .lp-hero h1 { font-size: 36px; }
+  .lp-hero__sub { font-size: 26px; }
+  .lp-hero__text { font-size: 16px; }
+  .lp-btns .lp-btn { flex: 1 1 100%; }
+  .lp-tier__top { grid-template-columns: 1fr; }
+  .lp-ccard { max-width: 230px; }
+  .lp-box .lp-list li, .lp-res .lp-list li, .lp-why p, .lp-how p, .lp-intro, .lp-join p { font-size: 16px; }
+  .lp-card__n { margin-bottom: 14px; }
+}

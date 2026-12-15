@@ -39,7 +39,7 @@ jobs:
             mirror --reverse --verbose --parallel=4 assets assets;
             mirror --reverse --verbose --parallel=4 \
               --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .gitignore \
-              --exclude-glob _src/ --exclude-glob README.md \
+              --exclude-glob _src/ --exclude-glob backup/ --exclude-glob README.md \
               --exclude-glob api/config.php --exclude-glob api/config.example.php \
               --exclude-glob data/ --exclude-glob uploads/ \
               ./ ./;

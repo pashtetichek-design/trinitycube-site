@@ -57,9 +57,10 @@ function showAllStatic() {
 function initHeader() {
   const header = $('#header');
   const sticky = $('#stickyCta');
+  const solidTop = !!document.querySelector('[data-solid-header]');
   const onScroll = () => {
     const y = window.scrollY;
-    header?.classList.toggle('is-solid', y > 40);
+    header?.classList.toggle('is-solid', y > 40 || solidTop);
     sticky?.classList.toggle('is-on', y > window.innerHeight * 0.6);
   };
   onScroll();
