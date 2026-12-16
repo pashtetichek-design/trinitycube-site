@@ -315,7 +315,7 @@ async function loadContent() {
       .filter((e) => { const t = Date.parse(e.date); return isNaN(t) || t >= now; })
       .sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0))
       .slice(0, 3);
-    evBox.innerHTML = events.length ? events.map(eventCard).join('') : `<p class="cards__empty">${T.noEvents}</p>`;
+    evBox.innerHTML = events.length ? events.map(eventCard).join('') : ($('.go-feature') ? '' : `<p class="cards__empty">${T.noEvents}</p>`);
     initReveal(evBox);
   }
   if (arBox) {
