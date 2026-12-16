@@ -763,3 +763,76 @@ p { margin: 0 0 1em; }
   .lp-box .lp-list li, .lp-res .lp-list li, .lp-why p, .lp-how p, .lp-intro, .lp-join p { font-size: 16px; }
   .lp-card__n { margin-bottom: 14px; }
 }
+
+/* ===== Grand Opening (White / Gold) ===== */
+.lp--go { --lp-serif: "Noto Serif Display", "Times New Roman", Georgia, serif; --go-gold: #a8813a; --go-btn: #d9b874; --go-panel: #f4f0ea; --go-line: #c9a35a; font-family: "Lato", var(--sans); color: #3c3835; background: #fff; }
+.lp--go .lp-kicker { font-family: "Lato", var(--sans); font-weight: 700; font-size: 12px; letter-spacing: .08em; color: var(--go-gold); margin-bottom: 10px; }
+.lp--go h1, .lp--go h2, .lp--go h3 { color: #3c3835; }
+.go-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 34px; border: 0; border-radius: 2px; background: var(--go-btn, #d9b874); color: #3a2c14; font-family: "Lato", var(--sans); font-size: 14px; font-weight: 700; letter-spacing: .02em; cursor: pointer; transition: background .3s var(--ease), transform .3s var(--ease); }
+.go-btn:hover { background: #cba45a; }
+.go-hero { padding: calc(var(--header-h) + 34px) 0 clamp(30px, 4vw, 50px); }
+.go-hero__head { padding-bottom: 22px; }
+.go-hero h1 { font-size: clamp(38px, 5vw, 62px); line-height: 1.08; font-weight: 300; margin-bottom: 8px; }
+.go-hero__sub { font-family: var(--lp-serif); font-size: clamp(20px, 2vw, 26px); color: #6a625c; margin: 0; }
+.go-hero__grid { display: grid; grid-template-columns: 1.08fr 1fr; background: var(--go-panel); }
+.go-hero__img img { width: 100%; height: 100%; min-height: 420px; max-height: 640px; object-fit: cover; object-position: 50% 0; }
+.go-hero__panel { padding: clamp(28px, 4vw, 56px) clamp(22px, 3.4vw, 48px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.go-hero__panel h2 { font-size: clamp(30px, 3.4vw, 46px); line-height: 1.2; font-weight: 300; margin-bottom: 18px; }
+.go-hero__panel p { font-size: 17px; line-height: 1.6; color: #4a4542; margin-bottom: 28px; }
+.go-hero__label { margin-bottom: 4px !important; }
+.go-hero__time { font-family: var(--lp-serif); font-size: clamp(48px, 5.4vw, 70px); line-height: 1.05; font-weight: 300; color: #3c3835; margin-bottom: 28px; }
+.go-hero__panel .go-btn { width: 100%; max-width: 360px; }
+.go-invite { padding: 26px 0 0; border-bottom: 1px solid #3c3835; padding-bottom: 22px; }
+.go-invite__lead { font-weight: 700; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.55; max-width: 860px; margin-bottom: 8px; }
+.go-invite__note { margin: 0; font-size: 14px; color: #6a625c; }
+.go-h2 { font-size: clamp(28px, 3.2vw, 40px); line-height: 1.2; font-weight: 300; margin-bottom: 26px; }
+.go-h2--big { font-size: clamp(36px, 4.6vw, 58px); margin-bottom: 8px; }
+.go-story { padding-top: 10px; }
+.go-story__text { max-width: 900px; }
+.go-story__text p { font-size: 17px; line-height: 1.7; color: #4a4542; }
+.go-strip { margin-top: 34px; overflow: hidden; }
+.go-strip img { width: 100%; height: auto; min-height: 110px; object-fit: cover; }
+.go-strip--tall { margin: 16px 0 40px; }
+.go-strip--tall img { min-height: 200px; }
+.go-program { padding-top: 10px; }
+.go-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 30px; max-width: 980px; }
+.go-steps li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: start; }
+.go-steps__n { font-family: var(--lp-serif); font-size: 34px; line-height: 1; font-weight: 300; color: var(--go-gold); }
+.go-steps h3 { font-family: "Lato", var(--sans) !important; font-weight: 700 !important; font-size: 18px; margin-bottom: 6px; }
+.go-steps p { margin: 0; font-size: 16px; line-height: 1.6; color: #4a4542; }
+.go-dress { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px 50px; align-items: center; background: var(--go-panel); padding: clamp(22px, 3vw, 34px) clamp(20px, 3vw, 40px); margin-top: 56px; }
+.go-dress__title { font-family: var(--lp-serif); font-size: clamp(30px, 3.4vw, 42px); letter-spacing: .04em; font-weight: 300; color: #3c3835; }
+.go-dress p { margin: 0; font-size: 16px; line-height: 1.6; }
+.go-contacts { display: grid; grid-template-columns: 1.4fr 1fr; gap: 26px 50px; border-top: 1px solid var(--go-line); border-bottom: 1px solid var(--go-line); padding: 24px 0; margin-top: 40px; }
+.go-contacts b { display: block; font-size: 20px; margin-bottom: 6px; color: #3c3835; }
+.go-contacts p { margin: 0; color: #6a625c; font-size: 15px; max-width: 420px; }
+.go-final { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; margin-top: 40px; }
+.go-final p { margin: 0; font-family: var(--lp-serif); font-size: clamp(24px, 2.6vw, 32px); font-weight: 300; color: #3c3835; }
+
+/* картка Grand Opening в афіші на головній */
+.go-feature { display: grid; grid-template-columns: 1fr 1.15fr; background: #f4f0ea; margin-bottom: 28px; overflow: hidden; transition: box-shadow .4s var(--ease); }
+.go-feature:hover { box-shadow: var(--shadow); }
+.go-feature__img img { width: 100%; height: 100%; min-height: 300px; max-height: 460px; object-fit: cover; object-position: 50% 30%; transition: transform 1s var(--ease); }
+.go-feature:hover .go-feature__img img { transform: scale(1.03); }
+.go-feature__body { padding: clamp(24px, 3.4vw, 48px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.go-feature__kicker { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #a8813a; margin-bottom: 12px; }
+.go-feature h3 { font-family: "Noto Serif Display", var(--serif); font-weight: 300; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.15; color: #3c3835; margin-bottom: 14px; }
+.go-feature p { font-size: 15px; line-height: 1.6; color: #4a4542; margin-bottom: 14px; }
+.go-feature__meta { font-size: 14px; font-weight: 600; color: #3c3835; margin-bottom: 24px; }
+.go-feature__btns { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+.go-feature__more svg { height: 14px; }
+.go-feature__more { margin: 0; padding: 0; font-size: 14px; font-weight: 600; color: #3c3835; }
+
+@media (max-width: 960px) {
+  .go-hero__grid, .go-feature { grid-template-columns: 1fr; }
+  .go-hero__img img { height: auto; min-height: 0; max-height: 480px; aspect-ratio: 4 / 3.4; object-position: 50% 0; }
+  .go-feature__img img { height: auto; min-height: 0; max-height: 340px; aspect-ratio: 16 / 10; object-position: 50% 0; }
+  .go-dress, .go-contacts { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .go-steps li { grid-template-columns: 46px 1fr; }
+  .go-steps__n { font-size: 28px; }
+  .go-hero__panel .go-btn, .go-final .go-btn { width: 100%; max-width: none; }
+  .go-strip img { min-height: 90px; }
+  .go-strip--tall img { min-height: 150px; }
+}
