@@ -160,6 +160,9 @@ p { margin: 0 0 1em; }
 .mnav .sub { padding: 0 0 14px 14px; }
 .mnav .sub a { display: block; padding: 5px 0; font-size: 14px; color: var(--muted); }
 .mnav__foot { margin-top: 30px; display: grid; gap: 14px; }
+.mnav__lang { position: absolute; top: 20px; left: 32px; display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.mnav__lang > * { min-width: 56px; padding: 0 16px; line-height: 44px; text-align: center; font-size: 14px; font-weight: 600; letter-spacing: .1em; color: var(--ink); }
+.mnav__lang > [aria-current] { background: var(--ink); color: #fff; }
 
 /* ---------- hero ---------- */
 .hero {
