@@ -365,7 +365,13 @@ function initBooking() {
 
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-book]');
-    if (b) { e.preventDefault(); open(b); return; }
+    if (b) {
+      e.preventDefault();
+      const lead = $('[data-lead-form]');
+      // на рекламних сторінках загальні кнопки шапки ведуть до форми на самій сторінці
+      if (lead && !b.dataset.direction) toLeadForm(lead, b); else open(b);
+      return;
+    }
     if (e.target.closest('[data-close]') && modal.classList.contains('is-open')) close();
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('is-open')) close(); });
@@ -411,9 +417,65 @@ function initBooking() {
   });
 }
 
+/* ---------- форма на рекламній сторінці (Пілатес, Йога) ---------- */
+function toLeadForm(form, btn) {
+  form.dataset.via = btn.dataset.source || '';
+  if (btn.dataset.pick) form.elements.detail.value = btn.dataset.pick;
+  form.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+  form.elements.name.focus({ preventScroll: true });
+}
+
+function initLeadForm() {
+  const form = $('[data-lead-form]');
+  if (!form) return;
+  const { name, phone } = form.elements;
+  const err = $('.form-error', form), done = form.nextElementSibling, submit = $('[type="submit"]', form);
+  const label = submit.textContent;
+
+  $$('a[href="#signup"]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); toLeadForm(form, a); }));
+  phone.addEventListener('input', () => { phone.value = phone.value.replace(/[^\d+()\-\s]/g, ''); });
+
+  // плаваюча кнопка не має закривати саму форму
+  const sticky = $('#stickyCta');
+  if (sticky && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([en]) => { sticky.hidden = en.isIntersecting; }).observe(form.parentElement);
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.classList.remove('is-on');
+    const digits = phone.value.replace(/\D/g, '');
+    const bad = [[name, name.value.trim().length >= 2], [phone, digits.length >= 10 && digits.length <= 13]].filter(([el, valid]) => {
+      el.closest('.field').classList.toggle('has-error', !valid);
+      el.setAttribute('aria-invalid', String(!valid));
+      return !valid;
+    });
+    if (bad.length) { bad[0][0].focus(); return; }
+    submit.disabled = true; submit.textContent = T.sending;
+    try {
+      const fd = new FormData(form);
+      const detail = fd.get('detail');
+      fd.delete('detail');
+      fd.append('direction', form.dataset.direction + (detail ? ` — ${detail}` : ''));
+      fd.append('source', form.dataset.via || form.dataset.source);
+      fd.append('page', location.href);
+      const res = await fetch(ROOT + 'api/send.php', { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.ok) throw new Error(json.error || 'send failed');
+      form.hidden = true; done.classList.add('is-on'); done.focus();
+    } catch (ex) {
+      err.innerHTML = T.error;
+      err.classList.add('is-on');
+    } finally {
+      submit.disabled = false; submit.textContent = label;
+    }
+  });
+}
+
 /* ---------- старт ---------- */
 initHeader();
 initBooking();
+initLeadForm();
 initHeroVideo();
 await loadLibs();
 if (!M && !A) showAllStatic();
